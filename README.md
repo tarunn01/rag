@@ -1,6 +1,15 @@
-# Local RAG Pipeline
+# Local RAG Pipeline — Legal Research Assistant
 
-A fully offline RAG pipeline that answers questions from your PDF and DOCX documents using a local reasoning model via Streamlit UI.
+Lawyers and junior associates spend hours digging through case files,
+contracts, and legal documents to find specific information. This project
+solves that — ask a direct question, get a precise answer instantly,
+entirely offline with no data leaving your machine.
+
+Built for document-heavy professions where confidentiality matters.
+
+> Currently supports direct Q&A on PDF/DOCX documents.
+> Agentic workflow for multi-step legal research — coming in future commits.
+
 
 ## Stack
 
