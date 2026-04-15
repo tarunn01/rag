@@ -1,5 +1,5 @@
 import os
-import fitz  # PyMuPDF — reads PDF files, extracts text page by page
+import pymupdf as fitz  # PyMuPDF — reads PDF files, extracts text page by page
 from docx import (
     Document,
 )  # python-docx — reads .docx Word files, extracts text from paragraphs

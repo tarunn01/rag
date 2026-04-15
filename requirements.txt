@@ -6,3 +6,4 @@ langchain-huggingface==0.1.2
 sentence-transformers==3.4.1
 chromadb==0.6.3
 ollama==0.4.7
+streamlit==1.56.0

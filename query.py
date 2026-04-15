@@ -10,7 +10,7 @@ from langchain.prompts import PromptTemplate
 # ---------------------------------------------------------------------------
 CHROMA_DB_DIR = "./chroma_db"
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
-OLLAMA_MODEL = "llama3.2:3b"
+OLLAMA_MODEL = "qwen3:0.6b"
 TOP_K = 5
 
 
