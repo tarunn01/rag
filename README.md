@@ -102,3 +102,15 @@ python ingest.py
 - Ask specific questions using terminology from the document
 - One topic per question works best
 - Avoid vague questions like "tell me everything" 
+
+
+## Screenshots
+
+**UI — asking a question**
+
+![UI screenshot](screenshot_ui.png)
+
+**Answer with source citation**
+
+![Answer screenshot](screenshot_answer.png)
+
